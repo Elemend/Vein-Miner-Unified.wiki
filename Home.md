@@ -17,4 +17,4 @@ This is where you edit the file so that it looks like this:
 ![Example2](https://github.com/Elemend/Vein-Miner-Unified/blob/master/vein_miner_unified/tag_example_only_ores.png)
 
 Then save the file and zip the datapack back up again so that the folderstructure is the same as in the first picture.
-And that's all there is to it. I hope that helped so that you can customise this datapack even more.
+And that's all there is to it. I hope that helped so that you can customise this datapack to how you like to have it.
