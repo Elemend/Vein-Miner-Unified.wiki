@@ -16,5 +16,7 @@ This is where you edit the file so that it looks like this:
 
 ![Example2](https://github.com/Elemend/Vein-Miner-Unified/blob/master/vein_miner_unified/tag_example_only_ores.png)
 
+I'd like to point out the Importance of the last entry in this list, or if it's the only entry in the list: There can't be a comma after that, otherwise the Block tag will be considered invalid and the datapack can't work. You see I didn't put a comma behind "#vm:ores". That's how it should be, otherwise it won't work.
+
 Then save the file and zip the datapack back up again so that the folderstructure is the same as in the first picture.
 And that's all there is to it. I hope that helped so that you can customise this datapack to how you like to have it.
