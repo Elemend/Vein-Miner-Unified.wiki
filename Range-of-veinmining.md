@@ -20,5 +20,4 @@ If the entity is found, i.e. the block is in range of those 4 blocks, the comman
 Then it runs the same commands again and again until either there are no more blocks to mine in range or the durability of the tool ran out.
 
 So how does one change the range then?
-the simple answer? - just change the numbers
-how? well, lower the
+tbd...
